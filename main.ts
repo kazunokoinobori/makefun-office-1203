@@ -11,6 +11,11 @@
 // the second is the disaster repeating itself — the apology for the
 // reply-all is itself a reply-all. No setup, no explanation, the loop
 // is the punchline.
+//
+// The number does the work: 400 people makes the mistake unfixable and
+// the apology itself the second offence. Kept the count concrete rather
+// than "everyone", and kept the second sentence short so the recursion
+// lands as the final beat.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
